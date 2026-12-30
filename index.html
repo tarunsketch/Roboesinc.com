@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roboesinc | Feed Ingredients & Global Sourcing</title>
+<meta name="description" content="Roboesinc sources poultry meal, poultry oil, poultry fat and soybean meal for India's animal feed and aquaculture industries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#153d2d; --forest2:#20543d; --lime:#c8df8a; --gold:#d6b878;
+  --ink:#17251f; --muted:#64716a; --paper:#f7f8f4; --white:#fff;
+  --line:#e3e9e1; --shadow:0 18px 50px rgba(17,43,31,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.7 "DM Sans",Arial,sans-serif;color:var(--ink);background:var(--paper)}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{width:min(1180px,calc(100% - 44px));margin:auto}
+header{position:absolute;z-index:10;top:0;left:0;right:0;color:#fff}
+.navbar{height:88px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:12px;font:800 1.25rem Manrope,sans-serif;letter-spacing:-.04em}
+.brand-mark{width:42px;height:42px;border-radius:13px;background:var(--lime);color:var(--forest);display:grid;place-items:center;font:800 1.1rem Manrope,sans-serif}
+nav{display:flex;align-items:center;gap:27px;font-size:.92rem;font-weight:600;color:#f2f6f0}
+nav a{opacity:.9}nav a:hover{opacity:1;color:var(--lime)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:13px 22px;font-weight:700;transition:.2s ease}
+.nav-cta{background:var(--lime);color:var(--forest);white-space:nowrap}
+.btn-primary{background:var(--lime);color:var(--forest)}
+.btn-outline{border:1px solid rgba(255,255,255,.5);color:#fff;background:rgba(255,255,255,.07)}
+.btn:hover,.nav-cta:hover{transform:translateY(-2px);filter:brightness(1.03)}
+.hero{min-height:720px;display:flex;align-items:center;position:relative;overflow:hidden;color:#fff;background:#173e2d}
+.hero-bg{position:absolute;inset:0;background:
+ linear-gradient(105deg,rgba(12,35,25,.92) 0%,rgba(18,54,38,.78) 48%,rgba(18,54,38,.18) 100%),
+ url("roboesinc_assets/homepage-farm-sunset.webp") center/cover}
+.hero:after{content:"";position:absolute;right:-12%;bottom:-38%;width:60vw;height:60vw;border:1px solid rgba(200,223,138,.18);border-radius:50%;box-shadow:0 0 0 70px rgba(200,223,138,.035),0 0 0 140px rgba(200,223,138,.025)}
+.hero-content{position:relative;z-index:1;padding:145px 0 110px;max-width:760px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700;color:var(--lime);margin-bottom:22px}
+.eyebrow:before{content:"";width:30px;height:2px;background:var(--lime)}
+h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-.045em;line-height:1.15}
+h1{font-size:clamp(2.8rem,6.2vw,5.3rem);max-width:800px}
+.hero p{font-size:1.17rem;color:#e1e9e2;max-width:620px;margin:24px 0 32px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:13px}
+.hero-note{margin-top:54px;display:flex;gap:26px;flex-wrap:wrap;color:#e1e9e2;font-size:.88rem}
+.hero-note span{display:flex;align-items:center;gap:9px}.hero-note i{width:7px;height:7px;border-radius:50%;background:var(--lime)}
+section{padding:94px 0}
+.section-head{max-width:720px;margin-bottom:44px}
+.section-head .eyebrow{color:var(--forest2)}
+.section-head h2{font-size:clamp(2rem,4vw,3.2rem);margin-bottom:17px}
+.section-head p{color:var(--muted);font-size:1.05rem}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.intro-photo{position:relative;border-radius:24px;overflow:hidden;min-height:430px;box-shadow:var(--shadow)}
+.intro-photo img{width:100%;height:100%;min-height:430px;object-fit:cover}
+.photo-label{position:absolute;left:22px;bottom:22px;background:#fff;color:var(--forest);padding:14px 18px;border-radius:14px;font-weight:700;box-shadow:var(--shadow)}
+.intro-copy h2{font-size:clamp(2rem,3.5vw,3rem);margin-bottom:20px}
+.intro-copy p{color:var(--muted);margin-bottom:18px}
+.check-list{display:grid;gap:12px;margin:25px 0}
+.check-list li{list-style:none;display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.check-list li:before{content:"✓";color:var(--forest);background:#e4efd0;width:25px;height:25px;flex:0 0 25px;border-radius:50%;display:grid;place-items:center;font-size:.8rem}
+.products{background:#edf1e9}
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.product-card{background:#fff;border-radius:20px;overflow:hidden;border:1px solid #e5eae2;transition:.25s}
+.product-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.product-card img{width:100%;height:210px;object-fit:cover}
+.product-body{padding:23px}
+.product-body h3{font-size:1.25rem;margin-bottom:10px}
+.product-body p{font-size:.92rem;color:var(--muted)}
+.product-tag{display:inline-block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--forest2);font-weight:700;background:#eaf1df;border-radius:20px;padding:5px 10px;margin-bottom:14px}
+.supplier{background:linear-gradient(120deg,#153d2d 0%,#1e503a 62%,#274e3c 100%);color:#fff;position:relative;overflow:hidden}
+.supplier:after{content:"";position:absolute;right:-100px;top:-160px;width:520px;height:520px;border:1px solid #ffffff18;border-radius:50%;box-shadow:0 0 0 65px #ffffff08,0 0 0 130px #ffffff06}
+.supplier-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:65px;align-items:center;position:relative;z-index:1}
+.supplier h2{font-size:clamp(2.2rem,4vw,3.4rem);margin-bottom:18px}
+.supplier p{color:#d8e3d9;max-width:600px}
+.supplier .eyebrow{color:var(--lime)}
+.steps{display:grid;gap:14px}
+.step{display:flex;gap:17px;padding:19px 20px;border:1px solid #ffffff25;background:#ffffff0a;border-radius:15px}
+.step-num{color:var(--lime);font:800 1rem Manrope,sans-serif}
+.step h3{font-size:1rem;letter-spacing:0;margin-bottom:4px}
+.step p{font-size:.88rem}
+.market{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.market-card{background:#fff;border:1px solid var(--line);padding:27px;border-radius:18px}
+.market-card strong{display:block;font:800 2.3rem Manrope,sans-serif;color:var(--forest);letter-spacing:-.05em}
+.market-card p{font-size:.9rem;color:var(--muted);margin-top:8px}
+.market-note{font-size:.78rem;color:var(--muted);margin-top:18px}
+.leadership{display:grid;grid-template-columns:.75fr 1.25fr;gap:55px;align-items:center}
+.leader-photo{border-radius:22px;overflow:hidden;max-height:380px}
+.leader-photo img{width:100%;height:380px;object-fit:cover;object-position:center 25%}
+.leadership h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:18px}
+.leadership p{color:var(--muted);max-width:620px}
+.leader-name{font-weight:800;color:var(--forest);font-size:1.15rem;margin-bottom:8px}
+.contact{background:#eaf0e7}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px}
+.contact h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:18px}
+.contact p{color:var(--muted);margin-bottom:12px}
+.contact-box{background:#fff;padding:30px;border-radius:20px;border:1px solid var(--line)}
+.contact-box h3{font-size:1.2rem;margin-bottom:15px}
+.contact-box a{color:var(--forest2);font-weight:700;overflow-wrap:anywhere}
+footer{background:#102d21;color:#d5e0d7;padding:35px 0}
+.footer-row{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap;font-size:.85rem}
+footer .brand{color:#fff}
+footer .brand-mark{background:var(--lime)}
+footer a:hover{color:var(--lime)}
+.backtop{position:fixed;right:22px;bottom:22px;background:var(--lime);color:var(--forest);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-size:1.2rem;box-shadow:var(--shadow);z-index:5}
+@media(max-width:950px){nav{gap:14px}.product-grid{grid-template-columns:repeat(2,1fr)}.intro,.supplier-grid,.leadership,.contact-grid{grid-template-columns:1fr;gap:35px}.intro-photo{order:2}.supplier-grid{gap:35px}}
+@media(max-width:680px){.navbar{height:auto;padding:17px 0;align-items:flex-start;flex-direction:column}.navbar nav{flex-wrap:wrap;font-size:.82rem}.nav-cta{display:none}.hero{min-height:680px}.hero-content{padding:175px 0 75px}.hero-note{gap:14px;flex-direction:column}.product-grid,.market{grid-template-columns:1fr}section{padding:68px 0}.product-card img{height:230px}.container{width:min(100% - 32px,1180px)}}
+</style>
+
+
+<style>
+/* Consistent typography and spacing refinements */
+body { font-family: "DM Sans", "Segoe UI", Arial, sans-serif !important; letter-spacing: 0; line-height: 1.65; }
+h1,h2,h3,.brand,.brand-mark,.market-card strong,.step-num { font-family: "Manrope", "Segoe UI", Arial, sans-serif !important; letter-spacing: -.035em; }
+.hero { min-height: 680px; }
+.hero-content { max-width: 790px; padding: 132px 0 92px; }
+h1 { font-size: clamp(2.65rem, 5.2vw, 4.7rem); line-height: 1.08; max-width: 780px; }
+.hero p { max-width: 600px; margin: 22px 0 28px; font-size: 1.08rem; line-height: 1.75; }
+.hero-note { margin-top: 40px; }
+section { padding: clamp(60px, 6vw, 88px) 0; }
+.section-head { margin-bottom: 36px; }
+.section-head h2 { line-height: 1.12; }
+.product-card img { height: 220px; object-fit: cover; }
+.product-body { padding: 24px; }
+.product-body p { line-height: 1.7; }
+@media (min-width: 1200px) { .hero-content { max-width: 760px; } h1 { font-size: 4.55rem; } }
+@media (max-width: 680px) { .hero-content { padding: 170px 0 72px; } h1 { font-size: clamp(2.45rem, 10vw, 3.5rem); } .hero p { font-size: 1rem; } section { padding: 54px 0; } }
+</style>
+<style>
+/* Latest layout fixes: tighter hero start, controlled content widths, responsive intro */
+.hero { min-height: 640px; }
+.hero-content { padding: 112px 0 72px; }
+.hero h1 { max-width: 760px; text-wrap: balance; }
+.hero .eyebrow { margin-bottom: 16px; }
+.hero p { margin-top: 20px; }
+.intro { grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: clamp(32px, 5vw, 68px); }
+.intro-photo { min-width: 0; min-height: 0; aspect-ratio: 1.12 / 1; }
+.intro-photo img { min-height: 0; height: 100%; object-fit: cover; object-position: center; }
+.intro-copy { min-width: 0; overflow-wrap: anywhere; }
+.intro-copy h2 { max-width: 620px; }
+.product-card img { height: 220px; object-fit: cover; object-position: center; background: #f6f7f4; }
+@media (min-width: 1200px) { .hero-content { padding-top: 105px; padding-bottom: 65px; } }
+@media (max-width: 950px) { .intro { grid-template-columns: 1fr; } .intro-photo { aspect-ratio: 16 / 9; order: 0; } .intro-copy { order: 1; } }
+@media (max-width: 680px) { .hero { min-height: 620px; } .hero-content { padding: 145px 0 62px; } .hero h1 { font-size: clamp(2.35rem, 9.5vw, 3.3rem); } .intro-photo { aspect-ratio: 4 / 3; } }
+</style>
+
+</head>
+<body>
+<header>
+  <div class="container navbar">
+    <a class="brand" href="#top"><span class="brand-mark">R</span> Roboesinc</a>
+    <nav aria-label="Main navigation">
+      <a href="#business">Our business</a><a href="#products">Products</a><a href="#suppliers">Suppliers</a><a href="#market">India market</a><a href="#leadership">Leadership</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#suppliers">Become a supplier <span>↗</span></a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="top">
+    <div class="hero-bg" role="img" aria-label="Green agricultural fields and farm landscape"></div>
+    <div class="container hero-content">
+      <div class="eyebrow">Global sourcing · Indian feed industry</div>
+      <h1>Reliable feed ingredients. A stronger food chain.</h1>
+      <p>Roboesinc connects quality ingredient producers with India’s growing animal feed and aquaculture industries, with a focus on dependable sourcing, product quality and trade compliance.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#suppliers">Partner with Roboesinc <span>↗</span></a><a class="btn btn-outline" href="#products">Explore ingredients</a></div>
+      <div class="hero-note"><span><i></i> Supplier-led sourcing</span><span><i></i> Quality-first approach</span><span><i></i> India market focus</span></div>
+    </div>
+  </section>
+
+  <section id="business">
+    <div class="container intro">
+      <div class="intro-photo">
+        <img src="roboesinc_assets\istockphoto-2143490032-612x612.jpg" alt="Animal feed product portfolio and packaged feed supplements">
+        <div class="photo-label">Sourcing for India's feed value chain</div>
+      </div>
+      <div class="intro-copy">
+        <div class="eyebrow">Who we are</div>
+        <h2>Building trusted ingredient supply relationships</h2>
+        <p>Roboesinc is a Coimbatore-based sourcing business focused on feed ingredients for Indian poultry, livestock and aquaculture producers.</p>
+        <p>We work to connect capable international suppliers with buyers seeking consistent specifications, transparent communication and reliable trade execution.</p>
+        <ul class="check-list"><li>Supplier and product qualification</li><li>Specification-led ingredient sourcing</li><li>Trade and documentation coordination</li><li>Long-term commercial relationships</li></ul>
+        <a class="btn btn-primary" href="#contact">Talk to our team ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">Our business</div><h2>Feed ingredients we source</h2><p>We evaluate products against buyer specifications, quality documentation and the requirements of the intended market.</p></div>
+      <div class="product-grid">
+        <article class="product-card"><img src="roboesinc_assets/poultry-meal.webp" alt="Poultry and feed production" loading="lazy"><div class="product-body"><span class="product-tag">Animal protein</span><h3>Poultry meal</h3><p>Rendered, protein-rich poultry by-product meal used in animal feed and aquafeed. Key parameters include protein, ash, moisture and digestibility.</p></div></article>
+        <article class="product-card"><img src="roboesinc_assets/poultry-oil.webp" alt="Golden oil representing poultry oil" loading="lazy"><div class="product-body"><span class="product-tag">Feed energy</span><h3>Poultry oil</h3><p>Rendered oil used as an energy source and to support feed palatability. Quality checks include free fatty acids, moisture and oxidation.</p></div></article>
+        <article class="product-card"><img src="roboesinc_assets/poultry-fat.webp" alt="Rendered animal fat ingredient" loading="lazy"><div class="product-body"><span class="product-tag">Feed energy</span><h3>Poultry fat</h3><p>Rendered fat for compound feed formulations, assessed for moisture, impurities, stability and free fatty acid levels.</p></div></article>
+        <article class="product-card"><img src="roboesinc_assets/soybean-meal.webp" alt="Soybeans in a field" loading="lazy"><div class="product-body"><span class="product-tag">Plant protein</span><h3>Soybean meal</h3><p>A major plant-protein ingredient for poultry, livestock and aquaculture feed, sourced to meet buyer specifications.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="supplier" id="suppliers">
+    <div class="container supplier-grid">
+      <div><div class="eyebrow">For international suppliers</div><h2>Let's build a dependable route to the Indian market.</h2><p>Roboesinc is interested in connecting with qualified producers and exporters of feed ingredients. Share your product, plant and commercial details so our team can assess a potential fit.</p><div class="supplier-cta-wrap" style="margin-top:24px;display:flex;justify-content:flex-start;align-items:center;"><a class="btn btn-primary" href="mailto:georgestephen@roboesinc.com?subject=Supplier%20introduction%20-%20Roboesinc">Send supplier details ↗</a></div></div>
+      <div class="steps">
+        <div class="step"><div class="step-num">01</div><div><h3>Supplier introduction</h3><p>Company, plant location, country of origin, available volume, packing, price basis and lead time.</p></div></div>
+        <div class="step"><div class="step-num">02</div><div><h3>Product and quality review</h3><p>Specification sheet, recent COA, production process and quality assurance details.</p></div></div>
+        <div class="step"><div class="step-num">03</div><div><h3>Compliance and trade assessment</h3><p>Export documentation, veterinary certificates and import eligibility are reviewed before any shipment commitment.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="market">
+    <div class="container">
+      <div class="section-head"><div class="eyebrow">India market</div><h2>Serving a large and evolving feed ecosystem</h2><p>India's feed and aquaculture sectors create opportunities for quality ingredient suppliers. Market figures below describe the broader feed industry, not demand for any single Roboesinc product.</p></div>
+      <div class="market">
+        <div class="market-card"><strong>57.7 Mt</strong><p>Total Indian compound feed production, reported in Alltech Agri-Food Outlook 2026.</p></div>
+        <div class="market-card"><strong>2.89 Mt</strong><p>Indian aquaculture feed volume, reported in Alltech Agri-Food Outlook 2026.</p></div>
+        <div class="market-card"><strong>+4.4%</strong><p>Layer feed tonnage growth reported in the same outlook.</p></div>
+      </div>
+      <p class="market-note">Source: Alltech Agri-Food Outlook 2026. Figures cover the overall feed market, not poultry meal, poultry oil or poultry fat demand. Mt = million metric tonnes.</p>
+    </div>
+  </section>
+
+  <section id="leadership">
+    <div class="container leadership">
+      <div class="leader-photo"><img src="roboesinc_assets/george-stephen-ceo.webp" alt="George Stephen, CEO of Roboesinc" loading="lazy"></div>
+      <div><div class="eyebrow">Leadership</div><div class="leader-name">George Stephen · CEO</div><p>A serial entrepreneur whose ventures include Cosmo Cinemas and Roboesinc. Roboesinc's focus is on developing supplier relationships and sourcing quality feed ingredients for the Indian market.</p></div>
+    </div>
+  </section>
+
+  
+<section id="contact" class="roboesinc-contact-footer">
+  <div class="footer-main">
+    <div class="footer-company">
+      <div class="brand-mark">R</div>
+      <div class="footer-brand-name">Roboesinc</div>
+      <p class="footer-tagline">Global sourcing. Quality feed ingredients.</p>
+      <p>Coimbatore, Tamil Nadu, India</p>
+      <a class="footer-contact-button" href="mailto:georgestephen@roboesinc.com">Contact Roboesinc ↗</a>
+    </div>
+    <div class="footer-sitemap">
+      <h3>Sitemap</h3>
+      <div class="footer-links">
+        <a href="#business">Our Business</a>
+        <a href="#products">Products</a>
+        <a href="#suppliers">Suppliers</a>
+        <a href="#market">India Market</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+      <h3 class="footer-download-heading">For Suppliers</h3>
+      <a href="#suppliers">Supplier introduction &amp; product review ↗</a>
+    </div>
+    <div class="footer-related">
+      <h3>Business Enquiries</h3>
+      <p>Feed ingredient producers</p>
+      <p>International exporters</p>
+      <p>Indian feed industry buyers</p>
+      <a class="footer-email" href="mailto:georgestephen@roboesinc.com">georgestephen@roboesinc.com</a>
+      <p class="footer-phone">+91 80563 02661</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Roboesinc. All rights reserved.</span>
+    <span>Global sourcing for India's animal feed industry</span>
+  </div>
+</section>
+<style>
+.roboesinc-contact-footer { background:#fff; color:#26352d; padding:50px max(7.5%, calc((100% - 1240px)/2)) 0 !important; min-height:auto !important; }
+.roboesinc-contact-footer .footer-main { display:grid; grid-template-columns:1.05fr 1.65fr 1fr; gap:48px; padding-bottom:42px; }
+.roboesinc-contact-footer h3 { color:#6caa2b; font-size:16px; font-weight:650; margin:8px 0 22px; letter-spacing:-.01em; }
+.roboesinc-contact-footer p { color:#68736d; font-size:14px; margin:8px 0; line-height:1.65; }
+.roboesinc-contact-footer .brand-mark { width:44px;height:44px;border-radius:14px;background:#c7e58a;color:#164332;display:grid;place-items:center;font-weight:800;font-size:22px; }
+.roboesinc-contact-footer .footer-brand-name { font-size:23px;font-weight:750;color:#173c2d;margin:12px 0 8px;letter-spacing:-.04em; }
+.roboesinc-contact-footer .footer-tagline { font-size:13px; }
+.roboesinc-contact-footer .footer-contact-button { display:inline-block;margin-top:20px;border:1px solid #8dbb43;border-radius:28px;padding:12px 20px;color:#24513a;font-weight:650;font-size:14px;text-decoration:none; }
+.roboesinc-contact-footer .footer-links { display:grid;grid-template-columns:repeat(3,minmax(90px,1fr));gap:18px 20px; }
+.roboesinc-contact-footer a { color:#526159;text-decoration:none;font-size:14px;font-weight:550; }
+.roboesinc-contact-footer a:hover { color:#6caa2b; }
+.roboesinc-contact-footer .footer-download-heading { margin-top:30px;margin-bottom:12px; }
+.roboesinc-contact-footer .footer-related { border-left:1px solid #a9cf6a;padding-left:36px; }
+.roboesinc-contact-footer .footer-email { display:block;margin-top:20px;color:#24513a; }
+.roboesinc-contact-footer .footer-phone { color:#24513a;font-weight:650; }
+.roboesinc-contact-footer .footer-bottom { border-top:1px solid #e5eadf;padding:18px 0;display:flex;justify-content:space-between;gap:20px;color:#6a756e;font-size:12px; }
+@media(max-width:850px) { .roboesinc-contact-footer .footer-main { grid-template-columns:1fr 1fr;gap:30px; } .roboesinc-contact-footer .footer-related { border-left:0;padding-left:0; } }
+@media(max-width:560px) { .roboesinc-contact-footer { padding:38px 22px 0 !important; } .roboesinc-contact-footer .footer-main { grid-template-columns:1fr;gap:25px; } .roboesinc-contact-footer .footer-links { grid-template-columns:1fr 1fr; } .roboesinc-contact-footer .footer-bottom { flex-direction:column; } }
+</style>
+
+</body>
+</html>
